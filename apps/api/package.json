@@ -10,9 +10,9 @@
     "test": "vitest run --coverage"
   },
   "dependencies": {
-    "@nestjs/common": "^12.5.1",
-    "@nestjs/core": "^12.5.1",
-    "@nestjs/platform-express": "^12.5.1",
+    "@nestjs/common": "^12.6.1",
+    "@nestjs/core": "^12.6.1",
+    "@nestjs/platform-express": "^12.6.1",
     "@nestjs/swagger": "^12.1.2",
     "@rumbo/config": "workspace:*",
     "@rumbo/contracts": "workspace:*",
@@ -29,9 +29,9 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@nestjs/testing": "^12.5.1",
+    "@nestjs/testing": "^12.6.1",
     "@rumbo/vitest-config": "workspace:*",
-    "@testcontainers/postgresql": "^12.2.1",
+    "@testcontainers/postgresql": "^12.2.2",
     "@types/express": "^5.0.6",
     "@types/supertest": "^7.2.1",
     "supertest": "^7.3.2",
